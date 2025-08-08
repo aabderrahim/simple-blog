@@ -1,0 +1,260 @@
+body {
+  margin: 0;
+  padding: 0;
+  background: #fafafa;
+  font-family: Georgia, serif;
+  color: #333;
+}
+
+.container {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+h1, h2, h3 {
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  font-weight: normal;
+}
+
+a {
+  text-decoration: none;
+  color: #0366d6;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+.button.new-post {
+  margin-bottom: 1.5rem;
+  display: inline-block;
+  padding: .5rem 1rem;
+  border: 1px solid #0366d6;
+  color: #0366d6;
+  border-radius: 3px;
+}
+
+.articles-feed {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+
+.post-detail {
+  background: white;
+  padding: 2rem;
+  border-radius: 4px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  line-height: 1.7;
+}
+
+.post-detail h1 {
+  margin-bottom: 1rem;
+}
+
+.post-detail button.link {
+  margin-top: 2rem;
+  background: none;
+  border: none;
+  color: #0366d6;
+  cursor: pointer;
+}
+.write-form {
+  background: white;
+  padding: 2rem;
+  border-radius: 4px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.form-title {
+  font-size: 2rem;
+  border: none;
+  border-bottom: 1px solid #ddd;
+  padding: .5rem 0;
+}
+
+.form-body {
+  min-height: 200px;
+  border: none;
+  border-bottom: 1px solid #ddd;
+  padding: .5rem 0;
+}
+
+.button.publish {
+  align-self: flex-end;
+  background: #0366d6;
+  color: white;
+  padding: .8rem 1.2rem;
+  border: none;
+  border-radius: 3px;
+  cursor: pointer;
+}
+.tag {
+  display: inline-block;
+  background: #eee;
+  color: #555;
+  font-size: 0.8rem;
+  padding: 2px 6px;
+  border-radius: 3px;
+  margin-right: 5px;
+}
+.button.plus-articles, .button.show-less {
+  display: block;
+  width: fit-content;
+  margin: 20px auto;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  background-color: #2e8b57; /* A nice green color */
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.button.plus-articles:hover, .button.show-less:hover {
+  background-color: #3cb371; 
+}
+/* Header styles for desktop (default) */
+.header-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  background-color: #eee;
+  margin-bottom: 2rem;
+}
+
+.blog-title {
+  font-size: 24px;
+  font-weight: bold;
+  color: #333;
+}
+
+.desktop-links a {
+  margin-left: 20px;
+  color: #333;
+  text-decoration: none;
+  font-size: 16px;
+}
+
+/* Hide hamburger menu and its container on desktop */
+.menu-container {
+  display: none;
+}
+
+/* ------------------------------------- */
+/* MEDIA QUERY FOR MOBILE DEVICES */
+/* ------------------------------------- */
+
+@media (max-width: 768px) {
+  /* Hide the desktop links on smaller screens */
+  .desktop-links {
+    display: none;
+  }
+
+  /* Show the hamburger menu container */
+  .menu-container {
+    display: block;
+    position: relative;
+    z-index: 100;
+  }
+  
+  .menu-button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 10px;
+  }
+
+  .hamburger-line {
+    width: 25px;
+    height: 3px;
+    background-color: #333;
+    margin: 5px 0;
+    transition: all 0.3s ease;
+  }
+
+  .menu-links {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    width: 200px;
+    background: #f9f9f9;
+    border-radius: 4px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    display: none;
+    flex-direction: column;
+    padding: 10px;
+    z-index: 99;
+  }
+
+  .menu-links.open {
+    display: flex;
+  }
+
+  .menu-links a {
+    padding: 10px;
+    color: #333;
+    text-decoration: none;
+  }
+}
+/* Styling for the Contact Form */
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  margin-top: 2rem;
+  background: white;
+  padding: 2rem;
+  border-radius: 4px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 0.8rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 1rem;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  outline: none;
+  border-color: #0366d6;
+  box-shadow: 0 0 0 2px rgba(3, 102, 214, 0.2);
+}
+
+.contact-form textarea {
+  resize: vertical;
+}
+
+.button.submit {
+  background: #0366d6;
+  color: white;
+  padding: 0.8rem 1.2rem;
+  border: none;
+  border-radius: 3px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.button.submit:hover {
+  background: #0056b3;
+}
